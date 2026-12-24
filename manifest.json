@@ -1,0 +1,1335 @@
+{
+  "volume": {
+    "number": 16,
+    "repo": "engineering-mysteries-archive-16",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-16.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-Archive-16.zip",
+    "zip_sha256": "677132dd499c41c7684f60ad6353c26b5fe512220cfe9bb601ad2503dc7a050e",
+    "zip_bytes": 449562008,
+    "source_bytes": 449468241,
+    "release_bytes": 890386958,
+    "files": 102,
+    "episodes": [
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187
+    ]
+  },
+  "episodes": [
+    {
+      "number": 169,
+      "title": "How Copper Ore Becomes Pure Copper",
+      "description": "From real copper minerals and mining photographs through froth flotation, smelting and electrorefining to genuine cathodes and industrial copper wire. This episode follows a conventional sulfide ore route.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 39894484,
+      "archive": "engineering-mysteries-archive-16",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-169-Captions.srt",
+          "role": "captions",
+          "size": 2836,
+          "sha256": "6fd6598c00628fb5ca3a0148eb2054c5a241e19dc68c58e80541a37dbd002ba2",
+          "episode": 169,
+          "zip_path": "169/Engineering-Mysteries-169-Captions.srt",
+          "url": "media/169/Engineering-Mysteries-169-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-169-Credits.txt",
+          "role": "credits",
+          "size": 4196,
+          "sha256": "d8bb0d9986a665efef0675333ab8923b3d0a3314b514c7f68af2f177e1d48d45",
+          "episode": 169,
+          "zip_path": "169/Engineering-Mysteries-169-Credits.txt",
+          "url": "media/169/Engineering-Mysteries-169-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-169-How-Copper-Ore-Becomes-Pure-Copper.mp4",
+          "role": "video",
+          "size": 39338228,
+          "sha256": "fce1e7fb5e6ba0430b64bf52c01767ab6b6e2a12474678bf7114aa4fce05ed89",
+          "episode": 169,
+          "zip_path": "169/Engineering-Mysteries-169-How-Copper-Ore-Becomes-Pure-Copper.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-169-How-Copper-Ore-Becomes-Pure-Copper.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-169-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 545133,
+          "sha256": "0319003aaf3b8f48b512d29b0d158689fe114b6b9d64f0858d292e9edd7f6e4f",
+          "episode": 169,
+          "zip_path": "169/Engineering-Mysteries-169-Thumbnail.jpg",
+          "url": "media/169/Engineering-Mysteries-169-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-169-YouTube.txt",
+          "role": "youtube",
+          "size": 4091,
+          "sha256": "3f1206b049358b723de3f06ef48fefbf7d6b42ec7b78eadc3053413ebd241a4a",
+          "episode": 169,
+          "zip_path": "169/Engineering-Mysteries-169-YouTube.txt",
+          "url": "media/169/Engineering-Mysteries-169-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-169-How-Copper-Ore-Becomes-Pure-Copper.mp4",
+      "sha256": "fce1e7fb5e6ba0430b64bf52c01767ab6b6e2a12474678bf7114aa4fce05ed89",
+      "bytes": 39338228,
+      "thumbnail": "media/169/Engineering-Mysteries-169-Thumbnail.jpg"
+    },
+    {
+      "number": 170,
+      "title": "How Food Cans Get Their Double Seam",
+      "description": "A rolled rim hides layers of interlocked metal. See genuine food-cannery photographs, an actual beverage-can cutaway demonstrating the analogous seam principle, and original diagrams of the two forming operations, sealing compound and inspection.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 23976051,
+      "archive": "engineering-mysteries-archive-16",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-170-Captions.srt",
+          "role": "captions",
+          "size": 2774,
+          "sha256": "5a6661ca8c10361805275b9bc9a7dfc2008322faed49562e34562b5b0b027c71",
+          "episode": 170,
+          "zip_path": "170/Engineering-Mysteries-170-Captions.srt",
+          "url": "media/170/Engineering-Mysteries-170-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-170-Credits.txt",
+          "role": "credits",
+          "size": 2349,
+          "sha256": "1fdacf078feb16ab1891dfde346b746180703140b5ed09e9f5cdd2fd669a1fa4",
+          "episode": 170,
+          "zip_path": "170/Engineering-Mysteries-170-Credits.txt",
+          "url": "media/170/Engineering-Mysteries-170-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-170-How-Food-Cans-Get-a-Double-Seam.mp4",
+          "role": "video",
+          "size": 23377375,
+          "sha256": "0603ec5df8a3083f13e3ef23845979e15b85d500aa69945413905edbf7b49f81",
+          "episode": 170,
+          "zip_path": "170/Engineering-Mysteries-170-How-Food-Cans-Get-a-Double-Seam.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-170-How-Food-Cans-Get-a-Double-Seam.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-170-Narration.txt",
+          "role": "narration",
+          "size": 1505,
+          "sha256": "18f3cc237db6ce302474b045f0278a36241fd940c7c535594361dd9ea89f8c5f",
+          "episode": 170,
+          "zip_path": "170/Engineering-Mysteries-170-Narration.txt",
+          "url": "media/170/Engineering-Mysteries-170-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-170-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 589686,
+          "sha256": "e83d8ef6d97907591624e0bf02a4ae2a9e18d7664caf8b2751eee81fbcf405a6",
+          "episode": 170,
+          "zip_path": "170/Engineering-Mysteries-170-Thumbnail.jpg",
+          "url": "media/170/Engineering-Mysteries-170-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-170-YouTube.txt",
+          "role": "youtube",
+          "size": 2362,
+          "sha256": "a20c96fff115778f4e6b006a6a2f6077901311813637dd4258be2050fc4a2750",
+          "episode": 170,
+          "zip_path": "170/Engineering-Mysteries-170-YouTube.txt",
+          "url": "media/170/Engineering-Mysteries-170-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-170-How-Food-Cans-Get-a-Double-Seam.mp4",
+      "sha256": "0603ec5df8a3083f13e3ef23845979e15b85d500aa69945413905edbf7b49f81",
+      "bytes": 23377375,
+      "thumbnail": "media/170/Engineering-Mysteries-170-Thumbnail.jpg"
+    },
+    {
+      "number": 171,
+      "title": "How Zinc Protects Steel Even When Scratched",
+      "description": "Explore zinc’s two forms of corrosion protection: a physical barrier and sacrificial action at small exposed areas. Genuine hot-dip galvanizing plant photos, an actual laboratory micrograph, and original process diagrams illustrate the metallurgy.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 22774666,
+      "archive": "engineering-mysteries-archive-16",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-171-Captions.srt",
+          "role": "captions",
+          "size": 2709,
+          "sha256": "281f70fece742d319157c9ca0ce7be86e3d137031509933a042301e26f8f237d",
+          "episode": 171,
+          "zip_path": "171/Engineering-Mysteries-171-Captions.srt",
+          "url": "media/171/Engineering-Mysteries-171-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-171-Credits.txt",
+          "role": "credits",
+          "size": 2953,
+          "sha256": "3f09ab60eb99584744d828563f7cbbe9285abc13ff7f41eaae2ba5fdce1517df",
+          "episode": 171,
+          "zip_path": "171/Engineering-Mysteries-171-Credits.txt",
+          "url": "media/171/Engineering-Mysteries-171-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-171-How-Zinc-Protects-Steel-Through-Galvanizing.mp4",
+          "role": "video",
+          "size": 21981353,
+          "sha256": "f6bf17cf3122821e944b39014ca0ba5829776c35b957b00f3636d9d234826510",
+          "episode": 171,
+          "zip_path": "171/Engineering-Mysteries-171-How-Zinc-Protects-Steel-Through-Galvanizing.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-171-How-Zinc-Protects-Steel-Through-Galvanizing.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-171-Narration.txt",
+          "role": "narration",
+          "size": 1542,
+          "sha256": "82ac8ef13a1be57414cd4371bd1d5aaac6a745f2a25eb734f4aa8a800c1b6c50",
+          "episode": 171,
+          "zip_path": "171/Engineering-Mysteries-171-Narration.txt",
+          "url": "media/171/Engineering-Mysteries-171-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-171-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 783140,
+          "sha256": "ea5e33f15a9b71a32aefe4cdefe6e0dfbdc8e5cf22b06cdf54b6f8cba19d06f7",
+          "episode": 171,
+          "zip_path": "171/Engineering-Mysteries-171-Thumbnail.jpg",
+          "url": "media/171/Engineering-Mysteries-171-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-171-YouTube.txt",
+          "role": "youtube",
+          "size": 2969,
+          "sha256": "8a2e142311a25757f305918ab5a27578360a5dc03396caf09af23967b722a838",
+          "episode": 171,
+          "zip_path": "171/Engineering-Mysteries-171-YouTube.txt",
+          "url": "media/171/Engineering-Mysteries-171-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-171-How-Zinc-Protects-Steel-Through-Galvanizing.mp4",
+      "sha256": "f6bf17cf3122821e944b39014ca0ba5829776c35b957b00f3636d9d234826510",
+      "bytes": 21981353,
+      "thumbnail": "media/171/Engineering-Mysteries-171-Thumbnail.jpg"
+    },
+    {
+      "number": 172,
+      "title": "How an Aluminium Drink Can Is Made From a Flat Disc",
+      "description": "A flat aluminium disc becomes a surprisingly thin-walled seamless can body. Real physical manufacturing samples demonstrated by engineer Bill Hammack, an actual beverage canning line, and original cutaways explain cupping, redrawing, wall ironing, doming, trimming and finishing.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 51569554,
+      "archive": "engineering-mysteries-archive-16",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-172-Captions.srt",
+          "role": "captions",
+          "size": 2601,
+          "sha256": "74b7eb6c743c8cf0c2d8c26ee9d4edbd55e2869d1268ffcc4d44f68fe1db8b91",
+          "episode": 172,
+          "zip_path": "172/Engineering-Mysteries-172-Captions.srt",
+          "url": "media/172/Engineering-Mysteries-172-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-172-Credits.txt",
+          "role": "credits",
+          "size": 1785,
+          "sha256": "964ef2c3aa900ab1ff7af575350291db2799a5ad5c6737c58ed7a5718b79363b",
+          "episode": 172,
+          "zip_path": "172/Engineering-Mysteries-172-Credits.txt",
+          "url": "media/172/Engineering-Mysteries-172-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-172-How-Aluminium-Drink-Cans-Are-Drawn-and-Ironed.mp4",
+          "role": "video",
+          "size": 51110589,
+          "sha256": "8142225a5efd0e83249b2dc27faad9ac5548fb98d7169e837bd0d5812957196f",
+          "episode": 172,
+          "zip_path": "172/Engineering-Mysteries-172-How-Aluminium-Drink-Cans-Are-Drawn-and-Ironed.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-172-How-Aluminium-Drink-Cans-Are-Drawn-and-Ironed.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-172-Narration.txt",
+          "role": "narration",
+          "size": 1468,
+          "sha256": "ba38d36da37cfc0f2574eb421902a7bfab02903312cc7f2f3350a6bb9cd6e852",
+          "episode": 172,
+          "zip_path": "172/Engineering-Mysteries-172-Narration.txt",
+          "url": "media/172/Engineering-Mysteries-172-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-172-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 451280,
+          "sha256": "599148d70c54c7235462e0fd814ffd821b65ebf88ec9603ae7a0424c4d1027a9",
+          "episode": 172,
+          "zip_path": "172/Engineering-Mysteries-172-Thumbnail.jpg",
+          "url": "media/172/Engineering-Mysteries-172-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-172-YouTube.txt",
+          "role": "youtube",
+          "size": 1831,
+          "sha256": "82837bbe39cf873be0ce1378e4511489660dc28316e51fe9212713bdf26aeb50",
+          "episode": 172,
+          "zip_path": "172/Engineering-Mysteries-172-YouTube.txt",
+          "url": "media/172/Engineering-Mysteries-172-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-172-How-Aluminium-Drink-Cans-Are-Drawn-and-Ironed.mp4",
+      "sha256": "8142225a5efd0e83249b2dc27faad9ac5548fb98d7169e837bd0d5812957196f",
+      "bytes": 51110589,
+      "thumbnail": "media/172/Engineering-Mysteries-172-Thumbnail.jpg"
+    },
+    {
+      "number": 173,
+      "title": "How Does a Hole Punch Cut Without Drilling?",
+      "description": "Genuine hand punching demonstrations and original cutaways explain leverage, punch and die clearance, and shearing paper.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 33460253,
+      "archive": "engineering-mysteries-archive-16",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-173-Captions.srt",
+          "role": "captions",
+          "size": 2643,
+          "sha256": "757181d2b7186a27b2399d64618efc83966a151f7882d94cfc48473b96ca0208",
+          "episode": 173,
+          "zip_path": "173/Engineering-Mysteries-173-Captions.srt",
+          "url": "media/173/Engineering-Mysteries-173-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-173-Credits.txt",
+          "role": "credits",
+          "size": 1481,
+          "sha256": "afb1e1be450b1bc9f378ec3dca74a21fecc17eb92de8e5b9292cd2bcd9165360",
+          "episode": 173,
+          "zip_path": "173/Engineering-Mysteries-173-Credits.txt",
+          "url": "media/173/Engineering-Mysteries-173-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-173-How-Hole-Punches-Cut-Without-Drilling.mp4",
+          "role": "video",
+          "size": 33190333,
+          "sha256": "bd404f3fb0792552fd75a79975b68e64aef5a50fe6f8a914760308bfc50cfc9f",
+          "episode": 173,
+          "zip_path": "173/Engineering-Mysteries-173-How-Hole-Punches-Cut-Without-Drilling.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-173-How-Hole-Punches-Cut-Without-Drilling.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-173-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 264054,
+          "sha256": "842100105b7f3528c514224fd37c8ecba422da1c3eb5e6d99d490a0d87e7eb3d",
+          "episode": 173,
+          "zip_path": "173/Engineering-Mysteries-173-Thumbnail.jpg",
+          "url": "media/173/Engineering-Mysteries-173-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-173-YouTube.txt",
+          "role": "youtube",
+          "size": 1742,
+          "sha256": "eadd0a3314963ed03c0eb35b40531703c86b8714e9b515c721d9e047c3963087",
+          "episode": 173,
+          "zip_path": "173/Engineering-Mysteries-173-YouTube.txt",
+          "url": "media/173/Engineering-Mysteries-173-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-173-How-Hole-Punches-Cut-Without-Drilling.mp4",
+      "sha256": "bd404f3fb0792552fd75a79975b68e64aef5a50fe6f8a914760308bfc50cfc9f",
+      "bytes": 33190333,
+      "thumbnail": "media/173/Engineering-Mysteries-173-Thumbnail.jpg"
+    },
+    {
+      "number": 174,
+      "title": "Why Is a Tin Can Mostly Made of Steel?",
+      "description": "Discover the real transformation from cassiterite mineral to concentrated ore, refined tin and tin-coated packaging steel. Authentic tin ore, local ore processing, actual tin castings and packaging steel coils are supplemented with labeled explanatory diagrams. No continuous industrial smelting footage cleared.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 17329118,
+      "archive": "engineering-mysteries-archive-16",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-174-Captions.srt",
+          "role": "captions",
+          "size": 2849,
+          "sha256": "83d15fcd7bf2f24f966bf1517a6471232f51e58893bf68bc9552bf51bd3e5ee6",
+          "episode": 174,
+          "zip_path": "174/Engineering-Mysteries-174-Captions.srt",
+          "url": "media/174/Engineering-Mysteries-174-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-174-Credits.txt",
+          "role": "credits",
+          "size": 2794,
+          "sha256": "54c5b9b8e61522c700abcb7c2e310c969a8516460e837a28ba99ce3d669b47a3",
+          "episode": 174,
+          "zip_path": "174/Engineering-Mysteries-174-Credits.txt",
+          "url": "media/174/Engineering-Mysteries-174-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-174-Narration.txt",
+          "role": "narration",
+          "size": 1860,
+          "sha256": "3b12f306a66ae26bbf613a0e2d1472373ed6718cdc13f7602f28843d4f32849d",
+          "episode": 174,
+          "zip_path": "174/Engineering-Mysteries-174-Narration.txt",
+          "url": "media/174/Engineering-Mysteries-174-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-174-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 419616,
+          "sha256": "3c3903af4d90af07a932de85dfcb951f21db75da7c9d790e27f462a7827a949d",
+          "episode": 174,
+          "zip_path": "174/Engineering-Mysteries-174-Thumbnail.jpg",
+          "url": "media/174/Engineering-Mysteries-174-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-174-Why-Tin-Cans-Are-Mostly-Steel.mp4",
+          "role": "video",
+          "size": 16899261,
+          "sha256": "f2ce535173eaf0778ce9816a2c321e42cda6f177e5c5d03f6091b7f738219cf7",
+          "episode": 174,
+          "zip_path": "174/Engineering-Mysteries-174-Why-Tin-Cans-Are-Mostly-Steel.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-174-Why-Tin-Cans-Are-Mostly-Steel.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-174-YouTube.txt",
+          "role": "youtube",
+          "size": 2738,
+          "sha256": "1cd2c1b62f1919986f1cf83facd23a95364c79ac57c825dc4b7edeb119b5e829",
+          "episode": 174,
+          "zip_path": "174/Engineering-Mysteries-174-YouTube.txt",
+          "url": "media/174/Engineering-Mysteries-174-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-174-Why-Tin-Cans-Are-Mostly-Steel.mp4",
+      "sha256": "f2ce535173eaf0778ce9816a2c321e42cda6f177e5c5d03f6091b7f738219cf7",
+      "bytes": 16899261,
+      "thumbnail": "media/174/Engineering-Mysteries-174-Thumbnail.jpg"
+    },
+    {
+      "number": 175,
+      "title": "How One Wire Becomes a Coat Hanger",
+      "description": "One steel wire can become a clothes hanger with a triangular frame and a twisted neck. Real hanger photographs, clearly labelled related wire mesh machine footage and original diagrams explain automatic feeding, straightening, cutting and bending.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 12695864,
+      "archive": "engineering-mysteries-archive-16",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-175-How-One-Wire-Becomes-a-Coat-Hanger-Captions.srt",
+          "role": "captions",
+          "size": 3026,
+          "sha256": "5149fcd31c020c9f12f8cbd6b04604d1d32c698d561014ff0424a2a359539a0e",
+          "episode": 175,
+          "zip_path": "175/Engineering-Mysteries-175-How-One-Wire-Becomes-a-Coat-Hanger-Captions.srt",
+          "url": "media/175/Engineering-Mysteries-175-How-One-Wire-Becomes-a-Coat-Hanger-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-175-How-One-Wire-Becomes-a-Coat-Hanger-Credits.txt",
+          "role": "credits",
+          "size": 1588,
+          "sha256": "55d49e505edb0ef6beaaa3462e01b802fdaecd321af8cb3d1ce2507e8c329e8a",
+          "episode": 175,
+          "zip_path": "175/Engineering-Mysteries-175-How-One-Wire-Becomes-a-Coat-Hanger-Credits.txt",
+          "url": "media/175/Engineering-Mysteries-175-How-One-Wire-Becomes-a-Coat-Hanger-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-175-How-One-Wire-Becomes-a-Coat-Hanger-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 279241,
+          "sha256": "43587ef0e034a2902d346a2068b3f9c0234e2f43283bf89003a3e004ece4f034",
+          "episode": 175,
+          "zip_path": "175/Engineering-Mysteries-175-How-One-Wire-Becomes-a-Coat-Hanger-Thumbnail.jpg",
+          "url": "media/175/Engineering-Mysteries-175-How-One-Wire-Becomes-a-Coat-Hanger-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-175-How-One-Wire-Becomes-a-Coat-Hanger-YouTube.txt",
+          "role": "youtube",
+          "size": 1958,
+          "sha256": "b2b48b3c25745d39ed72337876691482258f98f0da8d251b5a42cb7ffccd2118",
+          "episode": 175,
+          "zip_path": "175/Engineering-Mysteries-175-How-One-Wire-Becomes-a-Coat-Hanger-YouTube.txt",
+          "url": "media/175/Engineering-Mysteries-175-How-One-Wire-Becomes-a-Coat-Hanger-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-175-How-One-Wire-Becomes-a-Coat-Hanger.mp4",
+          "role": "video",
+          "size": 12410051,
+          "sha256": "b7ed165dfde81211c2c98154ff408bcee345e0666504223ffd6f6cedf8b6a6c5",
+          "episode": 175,
+          "zip_path": "175/Engineering-Mysteries-175-How-One-Wire-Becomes-a-Coat-Hanger.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-175-How-One-Wire-Becomes-a-Coat-Hanger.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-175-How-One-Wire-Becomes-a-Coat-Hanger.mp4",
+      "sha256": "b7ed165dfde81211c2c98154ff408bcee345e0666504223ffd6f6cedf8b6a6c5",
+      "bytes": 12410051,
+      "thumbnail": "media/175/Engineering-Mysteries-175-How-One-Wire-Becomes-a-Coat-Hanger-Thumbnail.jpg"
+    },
+    {
+      "number": 176,
+      "title": "Why Can an Electric Toothbrush Charge Through Plastic?",
+      "description": "Authentic induction coil teardown photos and original diagrams reveal magnetic-field coupling from a charging base to a battery.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 26173981,
+      "archive": "engineering-mysteries-archive-16",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-176-Captions.srt",
+          "role": "captions",
+          "size": 2772,
+          "sha256": "ed5cafbbab00e2b5f5d22f88f68a4f1e77420579887bdf206bf2304fd634e81a",
+          "episode": 176,
+          "zip_path": "176/Engineering-Mysteries-176-Captions.srt",
+          "url": "media/176/Engineering-Mysteries-176-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-176-Credits.txt",
+          "role": "credits",
+          "size": 2125,
+          "sha256": "d65843e4015d262ccfaacfa0c6fd7fd782f61dfe0ea86985cbdd5b70591596b0",
+          "episode": 176,
+          "zip_path": "176/Engineering-Mysteries-176-Credits.txt",
+          "url": "media/176/Engineering-Mysteries-176-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-176-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 500313,
+          "sha256": "a8d5647a9dda32c94af7f11b2e7ab1b58f7b72c615cfabb550fa625d33e10f60",
+          "episode": 176,
+          "zip_path": "176/Engineering-Mysteries-176-Thumbnail.jpg",
+          "url": "media/176/Engineering-Mysteries-176-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-176-Why-Toothbrushes-Charge-Through-Plastic.mp4",
+          "role": "video",
+          "size": 25666367,
+          "sha256": "e1fdb267fcb6db0bb014a92b1cc69af15636fed451e66b4ae76371f0e6b056d1",
+          "episode": 176,
+          "zip_path": "176/Engineering-Mysteries-176-Why-Toothbrushes-Charge-Through-Plastic.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-176-Why-Toothbrushes-Charge-Through-Plastic.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-176-YouTube.txt",
+          "role": "youtube",
+          "size": 2404,
+          "sha256": "734a950a851111257e3d7fc3ba181f2614b698ead0b2dcf27f4b17909457f7b4",
+          "episode": 176,
+          "zip_path": "176/Engineering-Mysteries-176-YouTube.txt",
+          "url": "media/176/Engineering-Mysteries-176-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-176-Why-Toothbrushes-Charge-Through-Plastic.mp4",
+      "sha256": "e1fdb267fcb6db0bb014a92b1cc69af15636fed451e66b4ae76371f0e6b056d1",
+      "bytes": 25666367,
+      "thumbnail": "media/176/Engineering-Mysteries-176-Thumbnail.jpg"
+    },
+    {
+      "number": 177,
+      "title": "How Springs Are Made to Bounce Back",
+      "description": "A compression spring needs the right steel and carefully controlled coiling and treatment. Authentic spring and machinery photos, a real hot-coiling image and an elastic-pendulum demonstration accompany original diagrams showing pitch, treatment, end finishing and testing.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 13809751,
+      "archive": "engineering-mysteries-archive-16",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-177-How-Springs-Are-Made-to-Bounce-Back-Captions.srt",
+          "role": "captions",
+          "size": 3103,
+          "sha256": "e151cdc60237079bead1d7bda87741ed3ac94ee2541fa520c887e26b7b629546",
+          "episode": 177,
+          "zip_path": "177/Engineering-Mysteries-177-How-Springs-Are-Made-to-Bounce-Back-Captions.srt",
+          "url": "media/177/Engineering-Mysteries-177-How-Springs-Are-Made-to-Bounce-Back-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-177-How-Springs-Are-Made-to-Bounce-Back-Credits.txt",
+          "role": "credits",
+          "size": 2057,
+          "sha256": "e63d314aa993d3c6ad76b25ad82c72935ac99d336d41bc1c2acd438b76e86fd0",
+          "episode": 177,
+          "zip_path": "177/Engineering-Mysteries-177-How-Springs-Are-Made-to-Bounce-Back-Credits.txt",
+          "url": "media/177/Engineering-Mysteries-177-How-Springs-Are-Made-to-Bounce-Back-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-177-How-Springs-Are-Made-to-Bounce-Back-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 243995,
+          "sha256": "bce092014d6e1994cf2c690f3f33e4116293947bbd95f3e7904b7febe19b0596",
+          "episode": 177,
+          "zip_path": "177/Engineering-Mysteries-177-How-Springs-Are-Made-to-Bounce-Back-Thumbnail.jpg",
+          "url": "media/177/Engineering-Mysteries-177-How-Springs-Are-Made-to-Bounce-Back-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-177-How-Springs-Are-Made-to-Bounce-Back-YouTube.txt",
+          "role": "youtube",
+          "size": 2454,
+          "sha256": "f021f35dc191f970c61aeeccff84af85e3e36fd0a68311527fbe1782f2a4ab61",
+          "episode": 177,
+          "zip_path": "177/Engineering-Mysteries-177-How-Springs-Are-Made-to-Bounce-Back-YouTube.txt",
+          "url": "media/177/Engineering-Mysteries-177-How-Springs-Are-Made-to-Bounce-Back-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-177-How-Springs-Are-Made-to-Bounce-Back.mp4",
+          "role": "video",
+          "size": 13558142,
+          "sha256": "c3e1583dd8dd3384ccd57132ea17734dd7ba858788c97f26c9274587a9d3908b",
+          "episode": 177,
+          "zip_path": "177/Engineering-Mysteries-177-How-Springs-Are-Made-to-Bounce-Back.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-177-How-Springs-Are-Made-to-Bounce-Back.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-177-How-Springs-Are-Made-to-Bounce-Back.mp4",
+      "sha256": "c3e1583dd8dd3384ccd57132ea17734dd7ba858788c97f26c9274587a9d3908b",
+      "bytes": 13558142,
+      "thumbnail": "media/177/Engineering-Mysteries-177-How-Springs-Are-Made-to-Bounce-Back-Thumbnail.jpg"
+    },
+    {
+      "number": 178,
+      "title": "How Does Nickel Ore Become a Battery Ingredient?",
+      "description": "Two very different mineral routes can produce nickel used in materials, including some battery cathodes. Genuine mineral, flotation plant, historic nickel plant, refined metal and compound specimens. High-level labeled diagrams; not every battery uses nickel. No exact industrial nickel-refining footage cleared.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 21900158,
+      "archive": "engineering-mysteries-archive-16",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-178-Captions.srt",
+          "role": "captions",
+          "size": 3021,
+          "sha256": "426ea8963ca31ea90e6de218fd227f5aba792af89176dabd952bd8838f8f79af",
+          "episode": 178,
+          "zip_path": "178/Engineering-Mysteries-178-Captions.srt",
+          "url": "media/178/Engineering-Mysteries-178-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-178-Credits.txt",
+          "role": "credits",
+          "size": 2963,
+          "sha256": "c13d68b2dd69cde05c35889099a05659cab4b9b7ab62671f68879a4f2794a3d4",
+          "episode": 178,
+          "zip_path": "178/Engineering-Mysteries-178-Credits.txt",
+          "url": "media/178/Engineering-Mysteries-178-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-178-How-Nickel-Ore-Becomes-Battery-Ingredient.mp4",
+          "role": "video",
+          "size": 21240567,
+          "sha256": "d3c762d8380f4de2e01c1d0b6e14df57c6da67d2de373d455105e092eabdfbbe",
+          "episode": 178,
+          "zip_path": "178/Engineering-Mysteries-178-How-Nickel-Ore-Becomes-Battery-Ingredient.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-178-How-Nickel-Ore-Becomes-Battery-Ingredient.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-178-Narration.txt",
+          "role": "narration",
+          "size": 2066,
+          "sha256": "bedcdbfb5d9adacd66b6b8f8b9579ba9719773e641c4b9d2d776c195ba883899",
+          "episode": 178,
+          "zip_path": "178/Engineering-Mysteries-178-Narration.txt",
+          "url": "media/178/Engineering-Mysteries-178-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-178-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 648634,
+          "sha256": "dca40bf398b4c20f53905b4734e987f21db796cc639353767e0c011efebd0b37",
+          "episode": 178,
+          "zip_path": "178/Engineering-Mysteries-178-Thumbnail.jpg",
+          "url": "media/178/Engineering-Mysteries-178-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-178-YouTube.txt",
+          "role": "youtube",
+          "size": 2907,
+          "sha256": "87883e700c5c00b98298a98cd2124e7f567d7beabf4e3e8fbf60450433b057be",
+          "episode": 178,
+          "zip_path": "178/Engineering-Mysteries-178-YouTube.txt",
+          "url": "media/178/Engineering-Mysteries-178-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-178-How-Nickel-Ore-Becomes-Battery-Ingredient.mp4",
+      "sha256": "d3c762d8380f4de2e01c1d0b6e14df57c6da67d2de373d455105e092eabdfbbe",
+      "bytes": 21240567,
+      "thumbnail": "media/178/Engineering-Mysteries-178-Thumbnail.jpg"
+    },
+    {
+      "number": 179,
+      "title": "How Screws Get Threads Without Cutting",
+      "description": "Many metal screw threads are formed without cutting: hardened dies move the metal while the blank rolls. Real fastener photos and workshop footage, a clearly labelled example of a different thread-cutting method and original diagrams show how rolling works.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 12101614,
+      "archive": "engineering-mysteries-archive-16",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-179-How-Screws-Get-Threads-Without-Cutting-Captions.srt",
+          "role": "captions",
+          "size": 3290,
+          "sha256": "e99aab534dfab60f87de4d47278f8d90fa00247d643043af5eaa7facd97ac60a",
+          "episode": 179,
+          "zip_path": "179/Engineering-Mysteries-179-How-Screws-Get-Threads-Without-Cutting-Captions.srt",
+          "url": "media/179/Engineering-Mysteries-179-How-Screws-Get-Threads-Without-Cutting-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-179-How-Screws-Get-Threads-Without-Cutting-Credits.txt",
+          "role": "credits",
+          "size": 2081,
+          "sha256": "c25c06725a379d96bd050867863c9f5afd440c452aa0cdd03bcd0741e5ac8a60",
+          "episode": 179,
+          "zip_path": "179/Engineering-Mysteries-179-How-Screws-Get-Threads-Without-Cutting-Credits.txt",
+          "url": "media/179/Engineering-Mysteries-179-How-Screws-Get-Threads-Without-Cutting-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-179-How-Screws-Get-Threads-Without-Cutting-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 470877,
+          "sha256": "13b8b276e0c34f3a5c6779e2195561591302c59a9ed1d8d5585d7f7ee84bffd1",
+          "episode": 179,
+          "zip_path": "179/Engineering-Mysteries-179-How-Screws-Get-Threads-Without-Cutting-Thumbnail.jpg",
+          "url": "media/179/Engineering-Mysteries-179-How-Screws-Get-Threads-Without-Cutting-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-179-How-Screws-Get-Threads-Without-Cutting-YouTube.txt",
+          "role": "youtube",
+          "size": 2465,
+          "sha256": "a254a29c26b4282f3ae84bdd2bfab4e2056f24c55cdb5f4d89ac5f11bbab976a",
+          "episode": 179,
+          "zip_path": "179/Engineering-Mysteries-179-How-Screws-Get-Threads-Without-Cutting-YouTube.txt",
+          "url": "media/179/Engineering-Mysteries-179-How-Screws-Get-Threads-Without-Cutting-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-179-How-Screws-Get-Threads-Without-Cutting.mp4",
+          "role": "video",
+          "size": 11622901,
+          "sha256": "c13a132e87a1536bfc2de32730b0d66a6d916cc0d02c02dc0ded827a49dabcc7",
+          "episode": 179,
+          "zip_path": "179/Engineering-Mysteries-179-How-Screws-Get-Threads-Without-Cutting.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-179-How-Screws-Get-Threads-Without-Cutting.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-179-How-Screws-Get-Threads-Without-Cutting.mp4",
+      "sha256": "c13a132e87a1536bfc2de32730b0d66a6d916cc0d02c02dc0ded827a49dabcc7",
+      "bytes": 11622901,
+      "thumbnail": "media/179/Engineering-Mysteries-179-How-Screws-Get-Threads-Without-Cutting-Thumbnail.jpg"
+    },
+    {
+      "number": 180,
+      "title": "Why Does Chromium Make Steel Stainless?",
+      "description": "Follow genuine chromium ore and ferrochrome production materials into stainless steel. Real steel furnace footage explicitly shown as a general steelmaking example, not identified as stainless production. Authentic stainless steel pipe plant and clear diagrams explain passive corrosion protection.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 21541652,
+      "archive": "engineering-mysteries-archive-16",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-180-Captions.srt",
+          "role": "captions",
+          "size": 3038,
+          "sha256": "c22c0afe331655c24138780837c8992392ada0e92111c38740ac0f0b966d0126",
+          "episode": 180,
+          "zip_path": "180/Engineering-Mysteries-180-Captions.srt",
+          "url": "media/180/Engineering-Mysteries-180-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-180-Credits.txt",
+          "role": "credits",
+          "size": 2576,
+          "sha256": "6bb760ef8df216fc146fd2c3f070124138d7f66d746edad109f6cc1ad5c68f09",
+          "episode": 180,
+          "zip_path": "180/Engineering-Mysteries-180-Credits.txt",
+          "url": "media/180/Engineering-Mysteries-180-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-180-Narration.txt",
+          "role": "narration",
+          "size": 2015,
+          "sha256": "e809906cfeb0cfd88a350f4ee028cd0041a574f09867f34e9d32c34f158337fb",
+          "episode": 180,
+          "zip_path": "180/Engineering-Mysteries-180-Narration.txt",
+          "url": "media/180/Engineering-Mysteries-180-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-180-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 624883,
+          "sha256": "1f4065836bcd7555bc6823bc81f4823ed280cbec0515ac6e1b6a7acf4e9b06f8",
+          "episode": 180,
+          "zip_path": "180/Engineering-Mysteries-180-Thumbnail.jpg",
+          "url": "media/180/Engineering-Mysteries-180-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-180-Why-Chromium-Makes-Steel-Stainless.mp4",
+          "role": "video",
+          "size": 20906568,
+          "sha256": "f203c426eeb092f5cd914e384bf45a27e2e4f7712fec344e35deffbab136f527",
+          "episode": 180,
+          "zip_path": "180/Engineering-Mysteries-180-Why-Chromium-Makes-Steel-Stainless.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-180-Why-Chromium-Makes-Steel-Stainless.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-180-YouTube.txt",
+          "role": "youtube",
+          "size": 2572,
+          "sha256": "976514a91fb3040bb8455db914118cf3b30148c5643b6cca61716d26cb9b9011",
+          "episode": 180,
+          "zip_path": "180/Engineering-Mysteries-180-YouTube.txt",
+          "url": "media/180/Engineering-Mysteries-180-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-180-Why-Chromium-Makes-Steel-Stainless.mp4",
+      "sha256": "f203c426eeb092f5cd914e384bf45a27e2e4f7712fec344e35deffbab136f527",
+      "bytes": 20906568,
+      "thumbnail": "media/180/Engineering-Mysteries-180-Thumbnail.jpg"
+    },
+    {
+      "number": 181,
+      "title": "Why Can Soap Remove Grease When Water Cannot?",
+      "description": "Real soap-on-oil experiment, actual dishwashing, and molecular-style conceptual diagrams explain amphiphilic surfactants and micelles.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 20299880,
+      "archive": "engineering-mysteries-archive-16",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-181-Captions.srt",
+          "role": "captions",
+          "size": 2664,
+          "sha256": "7c812a5a34ecefbffd4f69c9362ee0b79fc8491110ad413f58a3b045910cdb6c",
+          "episode": 181,
+          "zip_path": "181/Engineering-Mysteries-181-Captions.srt",
+          "url": "media/181/Engineering-Mysteries-181-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-181-Credits.txt",
+          "role": "credits",
+          "size": 1206,
+          "sha256": "53d8d7ccc00401fe74c3dc52efee4a3588a0dfcc6e75776ce231b31750568042",
+          "episode": 181,
+          "zip_path": "181/Engineering-Mysteries-181-Credits.txt",
+          "url": "media/181/Engineering-Mysteries-181-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-181-How-Soap-Makes-Grease-Wash-Away.mp4",
+          "role": "video",
+          "size": 20092170,
+          "sha256": "a35dd706fb85bd0108a88635620ec92765de114bf7e1f51b54672f11121459fc",
+          "episode": 181,
+          "zip_path": "181/Engineering-Mysteries-181-How-Soap-Makes-Grease-Wash-Away.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-181-How-Soap-Makes-Grease-Wash-Away.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-181-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 202358,
+          "sha256": "1ab9fc8104fac06e738cb5e2a870bbf002b9cdd0b7932410495146b0760ea7f1",
+          "episode": 181,
+          "zip_path": "181/Engineering-Mysteries-181-Thumbnail.jpg",
+          "url": "media/181/Engineering-Mysteries-181-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-181-YouTube.txt",
+          "role": "youtube",
+          "size": 1482,
+          "sha256": "17e2457972e4c77e9e0ff1c8780e0e4655e458fbae26bfdb85b11b32c1598277",
+          "episode": 181,
+          "zip_path": "181/Engineering-Mysteries-181-YouTube.txt",
+          "url": "media/181/Engineering-Mysteries-181-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-181-How-Soap-Makes-Grease-Wash-Away.mp4",
+      "sha256": "a35dd706fb85bd0108a88635620ec92765de114bf7e1f51b54672f11121459fc",
+      "bytes": 20092170,
+      "thumbnail": "media/181/Engineering-Mysteries-181-Thumbnail.jpg"
+    },
+    {
+      "number": 182,
+      "title": "How a Bicycle Chain Is Stamped and Riveted",
+      "description": "Hundreds of carefully fitted parts work together in a bicycle chain. Real drivetrain footage and a genuine rivet photograph, labelled related stamping footage and original diagrams explain plates, rollers, bushless construction, assembly and pin riveting.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 18621172,
+      "archive": "engineering-mysteries-archive-16",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-182-How-a-Bicycle-Chain-Is-Stamped-and-Riveted-Captions.srt",
+          "role": "captions",
+          "size": 3151,
+          "sha256": "bb17927c5cb5ccbc362826cebd8679c3703b9ce0fc21959c3f5bd812434d5a15",
+          "episode": 182,
+          "zip_path": "182/Engineering-Mysteries-182-How-a-Bicycle-Chain-Is-Stamped-and-Riveted-Captions.srt",
+          "url": "media/182/Engineering-Mysteries-182-How-a-Bicycle-Chain-Is-Stamped-and-Riveted-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-182-How-a-Bicycle-Chain-Is-Stamped-and-Riveted-Credits.txt",
+          "role": "credits",
+          "size": 1803,
+          "sha256": "365cf02decb88eb57b6e54b1093493ca11a3d91ffdfe4aaa575b0cf7a7eea81d",
+          "episode": 182,
+          "zip_path": "182/Engineering-Mysteries-182-How-a-Bicycle-Chain-Is-Stamped-and-Riveted-Credits.txt",
+          "url": "media/182/Engineering-Mysteries-182-How-a-Bicycle-Chain-Is-Stamped-and-Riveted-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-182-How-a-Bicycle-Chain-Is-Stamped-and-Riveted-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 494246,
+          "sha256": "52dcfb8d6911df315ba030b36ef4528ac6a8890110f29600522677c290271d1d",
+          "episode": 182,
+          "zip_path": "182/Engineering-Mysteries-182-How-a-Bicycle-Chain-Is-Stamped-and-Riveted-Thumbnail.jpg",
+          "url": "media/182/Engineering-Mysteries-182-How-a-Bicycle-Chain-Is-Stamped-and-Riveted-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-182-How-a-Bicycle-Chain-Is-Stamped-and-Riveted-YouTube.txt",
+          "role": "youtube",
+          "size": 2189,
+          "sha256": "87a831cb3eeafefb8ed06a6be9a2f9bf8f1a9aa293e878c3ed83574ded029c12",
+          "episode": 182,
+          "zip_path": "182/Engineering-Mysteries-182-How-a-Bicycle-Chain-Is-Stamped-and-Riveted-YouTube.txt",
+          "url": "media/182/Engineering-Mysteries-182-How-a-Bicycle-Chain-Is-Stamped-and-Riveted-YouTube.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-182-How-a-Bicycle-Chain-Is-Stamped-and-Riveted.mp4",
+          "role": "video",
+          "size": 18119783,
+          "sha256": "cbf72c87eab968126b34f768c319ece11df12eaca33cc520205acff30da79067",
+          "episode": 182,
+          "zip_path": "182/Engineering-Mysteries-182-How-a-Bicycle-Chain-Is-Stamped-and-Riveted.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-182-How-a-Bicycle-Chain-Is-Stamped-and-Riveted.mp4"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-182-How-a-Bicycle-Chain-Is-Stamped-and-Riveted.mp4",
+      "sha256": "cbf72c87eab968126b34f768c319ece11df12eaca33cc520205acff30da79067",
+      "bytes": 18119783,
+      "thumbnail": "media/182/Engineering-Mysteries-182-How-a-Bicycle-Chain-Is-Stamped-and-Riveted-Thumbnail.jpg"
+    },
+    {
+      "number": 183,
+      "title": "Why Do Copper Refineries Produce Silver Too?",
+      "description": "Copper electrorefining can yield precious-metal-bearing anode residue. Real copper anodes, cathode copper, refined silver crystals, fine bullion, jewellery photography and authentic laboratory crystal-growth footage (separate demonstration, not an industrial refining process). High-level educational diagrams.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 23941385,
+      "archive": "engineering-mysteries-archive-16",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-183-Captions.srt",
+          "role": "captions",
+          "size": 2947,
+          "sha256": "bb3143c2aeb1669401cc1cb58ff21f6e6d1ee26a3938d42171666cc3a2b27d35",
+          "episode": 183,
+          "zip_path": "183/Engineering-Mysteries-183-Captions.srt",
+          "url": "media/183/Engineering-Mysteries-183-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-183-Credits.txt",
+          "role": "credits",
+          "size": 2816,
+          "sha256": "6a2b25cb70b9a202aa19d33d42a50f3097a4a453d759a8e5ae70de88cb1c6039",
+          "episode": 183,
+          "zip_path": "183/Engineering-Mysteries-183-Credits.txt",
+          "url": "media/183/Engineering-Mysteries-183-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-183-Narration.txt",
+          "role": "narration",
+          "size": 1992,
+          "sha256": "e0691e204daace533571c00df29c735e93ca69341ba10893cd2a058eca457fdb",
+          "episode": 183,
+          "zip_path": "183/Engineering-Mysteries-183-Narration.txt",
+          "url": "media/183/Engineering-Mysteries-183-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-183-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 609102,
+          "sha256": "decff6d4ff857b5b89bbdd10be357b279823b9ad7194db9fc417a585447efbec",
+          "episode": 183,
+          "zip_path": "183/Engineering-Mysteries-183-Thumbnail.jpg",
+          "url": "media/183/Engineering-Mysteries-183-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-183-Why-Copper-Refineries-Produce-Silver.mp4",
+          "role": "video",
+          "size": 23321705,
+          "sha256": "e619974825848833af0ae70cc988c222aa0cd4026c6d5d43269d3d613d1ac585",
+          "episode": 183,
+          "zip_path": "183/Engineering-Mysteries-183-Why-Copper-Refineries-Produce-Silver.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-183-Why-Copper-Refineries-Produce-Silver.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-183-YouTube.txt",
+          "role": "youtube",
+          "size": 2823,
+          "sha256": "c5e5c6267717a1b91ab4b33f83845bec0c6dbaaf5aa159a84402a19095e1b330",
+          "episode": 183,
+          "zip_path": "183/Engineering-Mysteries-183-YouTube.txt",
+          "url": "media/183/Engineering-Mysteries-183-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-183-Why-Copper-Refineries-Produce-Silver.mp4",
+      "sha256": "e619974825848833af0ae70cc988c222aa0cd4026c6d5d43269d3d613d1ac585",
+      "bytes": 23321705,
+      "thumbnail": "media/183/Engineering-Mysteries-183-Thumbnail.jpg"
+    },
+    {
+      "number": 184,
+      "title": "How Bicycle Rims Are Made",
+      "description": "See the hollow cross-section, forming, seam joining and holes behind a precision bicycle rim.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 17061702,
+      "archive": "engineering-mysteries-archive-16",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-184-Captions.srt",
+          "role": "captions",
+          "size": 2870,
+          "sha256": "61de51ef45aa683842297d195db92580e2a0ca466cabe01687df1689af880f28",
+          "episode": 184,
+          "zip_path": "184/Engineering-Mysteries-184-Captions.srt",
+          "url": "media/184/Engineering-Mysteries-184-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-184-Credits.txt",
+          "role": "credits",
+          "size": 2798,
+          "sha256": "6d7c9335478f84c406bc23d2c43f83f9c7a1e0bfa3cc57e49cf80a459e2cda11",
+          "episode": 184,
+          "zip_path": "184/Engineering-Mysteries-184-Credits.txt",
+          "url": "media/184/Engineering-Mysteries-184-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-184-How-Bicycle-Rims-Are-Made.mp4",
+          "role": "video",
+          "size": 16747484,
+          "sha256": "6cbefbee8516cb98a25b127f659911c660f4f396cf5b7f90f25734c25f699391",
+          "episode": 184,
+          "zip_path": "184/Engineering-Mysteries-184-How-Bicycle-Rims-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-184-How-Bicycle-Rims-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-184-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 306533,
+          "sha256": "12714679260b0a20c0e2aa6c0a5baa818a6cc2d3e468a705a1d5cabaf47cac7d",
+          "episode": 184,
+          "zip_path": "184/Engineering-Mysteries-184-Thumbnail.jpg",
+          "url": "media/184/Engineering-Mysteries-184-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-184-YouTube.txt",
+          "role": "youtube",
+          "size": 2017,
+          "sha256": "0458c7b4f608f7893f64e2e64604a227702994261b4172e76737cb0d4f8896f4",
+          "episode": 184,
+          "zip_path": "184/Engineering-Mysteries-184-YouTube.txt",
+          "url": "media/184/Engineering-Mysteries-184-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-184-How-Bicycle-Rims-Are-Made.mp4",
+      "sha256": "6cbefbee8516cb98a25b127f659911c660f4f396cf5b7f90f25734c25f699391",
+      "bytes": 16747484,
+      "thumbnail": "media/184/Engineering-Mysteries-184-Thumbnail.jpg"
+    },
+    {
+      "number": 185,
+      "title": "Why Does a Shampoo Bottle Spring Back After Squeezing?",
+      "description": "Actual shampoo squeezing photograph, related squeeze-bottle footage, authentic bottle base seam and original diagrams explain pressure and elastic recovery.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 17504452,
+      "archive": "engineering-mysteries-archive-16",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-185-Captions.srt",
+          "role": "captions",
+          "size": 2690,
+          "sha256": "16c0b2a6b40e509585a8e614d49e2ffa7f599a483cce45abb85936f1710d39d5",
+          "episode": 185,
+          "zip_path": "185/Engineering-Mysteries-185-Captions.srt",
+          "url": "media/185/Engineering-Mysteries-185-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-185-Credits.txt",
+          "role": "credits",
+          "size": 1614,
+          "sha256": "88296d2a65984ccfb3c4c8b3060261d52d26d638fed83129236970d9f26331bf",
+          "episode": 185,
+          "zip_path": "185/Engineering-Mysteries-185-Credits.txt",
+          "url": "media/185/Engineering-Mysteries-185-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-185-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 217539,
+          "sha256": "ec6662e7cd316a2c39fd8472395d4502bb610b149761af2529c0b0eb8527a429",
+          "episode": 185,
+          "zip_path": "185/Engineering-Mysteries-185-Thumbnail.jpg",
+          "url": "media/185/Engineering-Mysteries-185-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-185-Why-Shampoo-Bottles-Spring-Back.mp4",
+          "role": "video",
+          "size": 17280688,
+          "sha256": "5f1aabcb3fa442b405296621d94aea7a40b38f80c8a5fc354dad367ab10b2257",
+          "episode": 185,
+          "zip_path": "185/Engineering-Mysteries-185-Why-Shampoo-Bottles-Spring-Back.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-185-Why-Shampoo-Bottles-Spring-Back.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-185-YouTube.txt",
+          "role": "youtube",
+          "size": 1921,
+          "sha256": "47eef39e7a9d4fc7398e65bb8264546ade610f6ce4e37310a7e8a17df1bbe028",
+          "episode": 185,
+          "zip_path": "185/Engineering-Mysteries-185-YouTube.txt",
+          "url": "media/185/Engineering-Mysteries-185-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-185-Why-Shampoo-Bottles-Spring-Back.mp4",
+      "sha256": "5f1aabcb3fa442b405296621d94aea7a40b38f80c8a5fc354dad367ab10b2257",
+      "bytes": 17280688,
+      "thumbnail": "media/185/Engineering-Mysteries-185-Thumbnail.jpg"
+    },
+    {
+      "number": 186,
+      "title": "How Gold Ore Becomes Refined Gold",
+      "description": "Explore the hidden steps from rare gold-bearing ore to doré alloy, commercial refining, purity testing and jewellery. Actual mining, smelting and goldsmith visuals, with high-level science only.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 40567053,
+      "archive": "engineering-mysteries-archive-16",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-186-Captions.srt",
+          "role": "captions",
+          "size": 2709,
+          "sha256": "e9cbdfd91d952ce4fcddf002e3c7b6355095ea954c8d509b157d6386de4ae3b5",
+          "episode": 186,
+          "zip_path": "186/Engineering-Mysteries-186-Captions.srt",
+          "url": "media/186/Engineering-Mysteries-186-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-186-Credits.txt",
+          "role": "credits",
+          "size": 4410,
+          "sha256": "9b1901f03729e929feab882fc6205435f34947c639fb01fb270b7f57b0c7db32",
+          "episode": 186,
+          "zip_path": "186/Engineering-Mysteries-186-Credits.txt",
+          "url": "media/186/Engineering-Mysteries-186-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-186-How-Gold-Ore-Becomes-Refined-Gold.mp4",
+          "role": "video",
+          "size": 39977687,
+          "sha256": "dbffcd4fac6dee940ce91e45616a7206e0a3d0392c11be54b10f12fc34341ab7",
+          "episode": 186,
+          "zip_path": "186/Engineering-Mysteries-186-How-Gold-Ore-Becomes-Refined-Gold.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-186-How-Gold-Ore-Becomes-Refined-Gold.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-186-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 578054,
+          "sha256": "078f74a2eb4542f648535662f969e611b286c78c793310e3423c841c880fa7ce",
+          "episode": 186,
+          "zip_path": "186/Engineering-Mysteries-186-Thumbnail.jpg",
+          "url": "media/186/Engineering-Mysteries-186-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-186-YouTube.txt",
+          "role": "youtube",
+          "size": 4193,
+          "sha256": "def60a55e3cbcea8ce1a9acd51267979a061fbd16b37e67d2608134bc39bbf51",
+          "episode": 186,
+          "zip_path": "186/Engineering-Mysteries-186-YouTube.txt",
+          "url": "media/186/Engineering-Mysteries-186-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-186-How-Gold-Ore-Becomes-Refined-Gold.mp4",
+      "sha256": "dbffcd4fac6dee940ce91e45616a7206e0a3d0392c11be54b10f12fc34341ab7",
+      "bytes": 39977687,
+      "thumbnail": "media/186/Engineering-Mysteries-186-Thumbnail.jpg"
+    },
+    {
+      "number": 187,
+      "title": "How Bicycle Spokes Are Formed",
+      "description": "From wire to precise spokes, rolled threads and a carefully tensioned wheel.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 14245451,
+      "archive": "engineering-mysteries-archive-16",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-187-Captions.srt",
+          "role": "captions",
+          "size": 3208,
+          "sha256": "132f8505563878435c7fbd21537dc2f5a72b10e3f422d428f774c0a3f3033d14",
+          "episode": 187,
+          "zip_path": "187/Engineering-Mysteries-187-Captions.srt",
+          "url": "media/187/Engineering-Mysteries-187-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-187-Credits.txt",
+          "role": "credits",
+          "size": 2442,
+          "sha256": "458e1bb10a844e3f79c80e46f63273d0723c1c0e3b647720f069c4d892df87f0",
+          "episode": 187,
+          "zip_path": "187/Engineering-Mysteries-187-Credits.txt",
+          "url": "media/187/Engineering-Mysteries-187-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-187-How-Bicycle-Spokes-Are-Made.mp4",
+          "role": "video",
+          "size": 13983698,
+          "sha256": "44c59c3d19eb8e62e5520bb847b878945797d83045f34f675dbb0a7ed550d228",
+          "episode": 187,
+          "zip_path": "187/Engineering-Mysteries-187-How-Bicycle-Spokes-Are-Made.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-187-How-Bicycle-Spokes-Are-Made.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-187-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 254217,
+          "sha256": "ced68f3ee1a01ffc2feed58efec0b3f6a54d4b72fdab693c81b50cb7f1a861c6",
+          "episode": 187,
+          "zip_path": "187/Engineering-Mysteries-187-Thumbnail.jpg",
+          "url": "media/187/Engineering-Mysteries-187-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-187-YouTube.txt",
+          "role": "youtube",
+          "size": 1886,
+          "sha256": "3d0cf4618fdd14357dce2dca47ab5d0809eb4d05e8f8c35e7e6b2b7bf9e17ac3",
+          "episode": 187,
+          "zip_path": "187/Engineering-Mysteries-187-YouTube.txt",
+          "url": "media/187/Engineering-Mysteries-187-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-16/releases/download/archive-v1/Engineering-Mysteries-187-How-Bicycle-Spokes-Are-Made.mp4",
+      "sha256": "44c59c3d19eb8e62e5520bb847b878945797d83045f34f675dbb0a7ed550d228",
+      "bytes": 13983698,
+      "thumbnail": "media/187/Engineering-Mysteries-187-Thumbnail.jpg"
+    }
+  ]
+}
